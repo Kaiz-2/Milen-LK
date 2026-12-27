@@ -1,31 +1,31 @@
 # Milen
 
-Una barra ligera para Windows 11, con los colores de tu fondo de pantalla. En inglés, español, francés, alemán, ruso y portugués de Brasil. Aquí solo están las descargas.
+A light bar for Windows 11, with the colors of your wallpaper. In English, Spanish, French, German, Russian and Brazilian Portuguese. Only the downloads are here.
 
-## Descargar
+## Download
 
-**[Milen-Setup.exe](https://github.com/Kaiz-2/Milen-LK/releases/latest/download/Milen-Setup.exe)**, para Windows 11 de 64 bits.
+**[Milen-Setup.exe](https://github.com/Kaiz-2/Milen-LK/releases/latest/download/Milen-Setup.exe)**, for 64-bit Windows 11.
 
-1. Ábrelo. La primera vez, Windows avisará de que no conoce el programa: «Más información» y «Ejecutar de todas formas».
-2. Elige el idioma: el instalador empieza en inglés.
-3. Sigue los tres pasos: la barra, los colores, y dónde y cuándo. Una vista previa enseña cómo va a quedar.
+1. Open it. The first time, Windows will warn you that it does not know the program: choose "More info" and "Run anyway".
+2. Choose your language.
+3. Follow the three steps: the bar, the colors, and where and when. A preview shows how it will look.
 
-Se instala solo para tu usuario y no pide permisos de administrador.
+It installs just for your user and asks for no administrator rights.
 
-## Actualizar
+## Update
 
-Milen mira una vez al día si hay una versión nueva. Si la hay, te avisa, y no descarga nada hasta que pulses «Actualizar». Tus ajustes y tus tareas se quedan como están. Se puede apagar en los Ajustes.
+Milen checks once a day whether there is a new version. If there is, it tells you, and downloads nothing until you click "Update". Your settings and tasks stay as they are. You can turn this off in the settings.
 
-## Quitar
+## Uninstall
 
-En los Ajustes de Milen > General, o en Configuración > Aplicaciones > Aplicaciones instaladas. La barra de Windows vuelve sola.
+In Milen's Settings > General, or in Windows Settings > Apps > Installed apps. The Windows taskbar comes back by itself.
 
-**Si algo va mal,** `Ctrl+Alt+Mayús+F12` cierra Milen y devuelve la barra de Windows.
+**If something goes wrong,** `Ctrl+Alt+Shift+F12` closes Milen and brings the Windows taskbar back.
 
-## Privacidad
+## Privacy
 
-Milen no envía datos. Solo se conecta para mirar si hay una versión nueva y para descargarla.
+Milen sends no data. It only connects to check whether there is a new version and to download it.
 
-## Licencias de terceros
+## Third-party licenses
 
-Milen lleva dentro las fuentes [Figtree](https://github.com/erikdkennedy/figtree) y, para el ruso, [Onest](https://github.com/google/fonts/tree/main/ofl/onest) (SIL Open Font License 1.1) y las bibliotecas [windows-rs](https://github.com/microsoft/windows-rs) y [serde_json](https://github.com/serde-rs/json) (MIT o Apache 2.0).
+Milen includes the fonts [Figtree](https://github.com/erikdkennedy/figtree) and, for Russian, [Onest](https://github.com/google/fonts/tree/main/ofl/onest) (SIL Open Font License 1.1), and the libraries [windows-rs](https://github.com/microsoft/windows-rs) and [serde_json](https://github.com/serde-rs/json) (MIT or Apache 2.0).
