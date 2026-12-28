@@ -1,6 +1,6 @@
 # Milen
 
-A light bar for Windows 11, with the colors of your wallpaper. In English, Spanish, French, German, Russian and Brazilian Portuguese. Only the downloads are here.
+A light bar for Windows 11, with the colors of your wallpaper or one of seven themes, and 111 widgets. In English, Spanish, French, German, Russian and Brazilian Portuguese. Only the downloads are here.
 
 ## Download
 
@@ -8,7 +8,7 @@ A light bar for Windows 11, with the colors of your wallpaper. In English, Spani
 
 1. Open it. The first time, Windows will warn you that it does not know the program: choose "More info" and "Run anyway".
 2. Choose your language.
-3. Follow the three steps: the bar, the colors, and where and when. A preview shows how it will look.
+3. Follow the steps: the bar, the theme or the colors, and where and when. A preview shows how it will look.
 
 It installs just for your user and asks for no administrator rights.
 
@@ -24,10 +24,13 @@ In Milen's Settings > General, or in Windows Settings > Apps > Installed apps. T
 
 ## Privacy
 
-Milen collects nothing about you. It connects to check whether there is a new version and to download it. Two more things are off until you turn them on in Settings > Privacy:
+Milen collects nothing about you. It connects to check whether there is a new version and to download it. The rest only happens if you turn it on or add it:
 
-- **Weather:** the place that you choose is sent to [Open-Meteo](https://open-meteo.com).
-- **Lyrics:** the title, the artist and the length of what plays are sent to [LRCLIB](https://lrclib.net).
+- **Weather**, in Settings > Privacy: the place that you choose is sent to [Open-Meteo](https://open-meteo.com).
+- **Lyrics**, in Settings > Privacy: the title, the artist and the length of what plays are sent to [LRCLIB](https://lrclib.net).
+- **Calendars and accounts**, in Settings > Accounts: Milen talks straight to each service, only to read. Your keys and links are kept on your PC, encrypted with your Windows account.
+- **Widgets that show something from outside**, such as coins, currencies or headlines, ask the service named in their panel while they are on your bar or their panel is open. Your public address is only asked for when you press its button.
+- **The Claude Code and Codex widgets** count usage from the files of those programs on your PC. They only keep figures, and send nothing.
 
 Your notifications are only read if you allow it, and are neither saved nor sent.
 
