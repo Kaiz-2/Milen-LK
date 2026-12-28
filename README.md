@@ -24,7 +24,12 @@ In Milen's Settings > General, or in Windows Settings > Apps > Installed apps. T
 
 ## Privacy
 
-Milen sends no data. It only connects to check whether there is a new version and to download it.
+Milen collects nothing about you. It connects to check whether there is a new version and to download it. Two more things are off until you turn them on in Settings > Privacy:
+
+- **Weather:** the place that you choose is sent to [Open-Meteo](https://open-meteo.com).
+- **Lyrics:** the title, the artist and the length of what plays are sent to [LRCLIB](https://lrclib.net).
+
+Your notifications are only read if you allow it, and are neither saved nor sent.
 
 ## Third-party licenses
 
