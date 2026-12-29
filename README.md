@@ -1,6 +1,6 @@
 # Milen
 
-A light bar for Windows 11, with the colors of your wallpaper or one of nine themes, and 112 widgets. In English, Spanish, French, German, Russian and Brazilian Portuguese. Only the downloads are here.
+A light bar for Windows 11, with the colors of your wallpaper or one of nineteen themes, and 112 widgets. In English, Spanish, French, German, Russian and Brazilian Portuguese. Only the downloads are here.
 
 ## Download
 
@@ -14,7 +14,7 @@ It installs just for your user and asks for no administrator rights.
 
 ## Update
 
-Milen checks once a day whether there is a new version. If there is, it tells you, and downloads nothing until you click "Update". Your settings and tasks stay as they are. You can turn this off in the settings.
+Milen checks every few hours whether there is a new version. If there is, it tells you, and downloads nothing until you click "Update". Your settings and tasks stay as they are. You can turn this off in the settings.
 
 ## Uninstall
 
@@ -31,7 +31,7 @@ Milen collects nothing about you. It connects to check whether there is a new ve
 - **Calendars and accounts**, in Settings > Accounts: Milen talks straight to each service, only to read. Your keys and links are kept on your PC, encrypted with your Windows account.
 - **Codes from Gmail**, off until you turn it on: Milen reads your recent mail straight from Google, only to find verification codes. It cannot change, delete or send anything.
 - **Discord calls**, only if you connect Discord: Milen talks to the Discord on your PC, and to discord.com for the permission and to renew it. It changes your microphone and sound, or hangs up, only when you press its buttons.
-- **Ideas and bugs**, in Settings: opens a GitHub issue in your browser with your text and a line of data that you see first. You are the one who sends it, and it is public.
+- **Ideas and bugs**, in Settings: only when you press Send, what you wrote and a line of data that you see first go to a private mailbox of the author, kept with Google and Discord. It needs no account, and says who you are only if you write it.
 - **Widgets that show something from outside**, such as coins, currencies or headlines, ask the service named in their panel while they are on your bar or their panel is open. Your public address is only asked for when you press its button.
 - **The Claude Code and Codex widgets** count usage from the files of those programs on your PC. They only keep figures, and send nothing.
 
