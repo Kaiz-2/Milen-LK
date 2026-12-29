@@ -1,6 +1,6 @@
 # Milen
 
-A light bar for Windows 11, with the colors of your wallpaper or one of seven themes, and 111 widgets. In English, Spanish, French, German, Russian and Brazilian Portuguese. Only the downloads are here.
+A light bar for Windows 11, with the colors of your wallpaper or one of nine themes, and 112 widgets. In English, Spanish, French, German, Russian and Brazilian Portuguese. Only the downloads are here.
 
 ## Download
 
@@ -29,6 +29,9 @@ Milen collects nothing about you. It connects to check whether there is a new ve
 - **Weather**, in Settings > Privacy: the place that you choose is sent to [Open-Meteo](https://open-meteo.com).
 - **Lyrics**, in Settings > Privacy: the title, the artist and the length of what plays are sent to [LRCLIB](https://lrclib.net).
 - **Calendars and accounts**, in Settings > Accounts: Milen talks straight to each service, only to read. Your keys and links are kept on your PC, encrypted with your Windows account.
+- **Codes from Gmail**, off until you turn it on: Milen reads your recent mail straight from Google, only to find verification codes. It cannot change, delete or send anything.
+- **Discord calls**, only if you connect Discord: Milen talks to the Discord on your PC, and to discord.com for the permission and to renew it. It changes your microphone and sound, or hangs up, only when you press its buttons.
+- **Ideas and bugs**, in Settings: opens a GitHub issue in your browser with your text and a line of data that you see first. You are the one who sends it, and it is public.
 - **Widgets that show something from outside**, such as coins, currencies or headlines, ask the service named in their panel while they are on your bar or their panel is open. Your public address is only asked for when you press its button.
 - **The Claude Code and Codex widgets** count usage from the files of those programs on your PC. They only keep figures, and send nothing.
 
